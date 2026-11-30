@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+weights/
+models/
+output/
+*.safetensors
+*.onnx
+*.onnx.data
+*.mxr
+.DS_Store

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sapiens2-pose-inference"
+version = "0.1.0"
+description = "Sapiens2 image-to-pose inference with Torch and MIGraphX"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "LicenseRef-Sapiens2"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+dependencies = [
+  "torch>=2.7", "torchvision", "numpy", "opencv-python", "pillow",
+  "safetensors", "tqdm", "scipy", "matplotlib", "iopath", "prettytable",
+  "termcolor", "accelerate", "rich", "transformers", "timm", "huggingface_hub",
+]
+
+[project.optional-dependencies]
+export = ["onnx", "onnxscript"]
+
+[project.scripts]
+sapiens2-pose = "sapiens2_pose.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sapiens", "sapiens.*", "sapiens2_pose"]
+namespaces = true
+
+[tool.setuptools.package-data]
+sapiens = ["**/*.py", "**/*.json", "**/*.yaml", "**/*.yml", "**/*.txt", "**/*.sh"]

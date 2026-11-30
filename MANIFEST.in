@@ -1,0 +1,3 @@
+include LICENSE THIRD_PARTY_NOTICES.md UPSTREAM_SOURCE.json
+recursive-include sapiens *.py *.sh
+recursive-include docs *.md

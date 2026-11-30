@@ -1,0 +1,1213 @@
+{
+  "repository": "https://github.com/facebookresearch/sapiens2",
+  "commit": "7e5bae88456ac418ff0e58e74106c9fe192055d4",
+  "modified_files": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "upstream_path": "LICENSE.md",
+      "git_blob_sha1": "f51b769746ebb599b815d0e884d4f68df68be230",
+      "sha256": "1c77a629ee16972ddb9844378038b20321143a6faf0cac26c2c04dc9b61c5288"
+    },
+    {
+      "path": "sapiens/__init__.py",
+      "upstream_path": "sapiens/__init__.py",
+      "git_blob_sha1": "f0392aebb036336c71255a955b1bf055207ff8ad",
+      "sha256": "af90067a5e72e7fa2f35e8b1c0eb8f1a09f36eb2c2239a36c272c4b39b48e2a4"
+    },
+    {
+      "path": "sapiens/backbones/__init__.py",
+      "upstream_path": "sapiens/backbones/__init__.py",
+      "git_blob_sha1": "ffd1afc09e0f2d57730ed79703b59d7ca167d5e0",
+      "sha256": "95d258a5082a95b95766f2042d050121f1b1931df662195f7fe6f9236e2cc675"
+    },
+    {
+      "path": "sapiens/backbones/sapiens.py",
+      "upstream_path": "sapiens/backbones/sapiens.py",
+      "git_blob_sha1": "6f9225e5bb192e874edafc3c9cb4cc9af46469f2",
+      "sha256": "67bc75e066c1bff0340acc6e4e2dd8ddf448742d69695ccd0395cb595f381311"
+    },
+    {
+      "path": "sapiens/backbones/sapiens2.py",
+      "upstream_path": "sapiens/backbones/sapiens2.py",
+      "git_blob_sha1": "8661d8d7509abf0e986de404d70364da23a19040",
+      "sha256": "850e9609d6af5c990eca5b975850b344de528ba3c36d4d42aaa12297318c42be"
+    },
+    {
+      "path": "sapiens/backbones/standalone/sapiens.py",
+      "upstream_path": "sapiens/backbones/standalone/sapiens.py",
+      "git_blob_sha1": "3f7d04ae087cf514d7050bce34f887a3285a39a8",
+      "sha256": "991bcf2313d4e6945659fc54bc7b4f3eebe9658cf8d64f52e58854a7e60003a5"
+    },
+    {
+      "path": "sapiens/backbones/standalone/sapiens2.py",
+      "upstream_path": "sapiens/backbones/standalone/sapiens2.py",
+      "git_blob_sha1": "9682f0481e05736f2743688a964230c63c3a06ea",
+      "sha256": "7046d482da440cbedf56d9c7fd5596fa0fb35747bb7dc9d34d3c5a638d8c51db"
+    },
+    {
+      "path": "sapiens/dense/__init__.py",
+      "upstream_path": "sapiens/dense/__init__.py",
+      "git_blob_sha1": "0f035f3cbea404e8b6a8b9281c1276fe2c5f1eaf",
+      "sha256": "7ea24913eded45f7fd8a7d58e7c441c2fb7293c472a657516cfc36dd079df5ea"
+    },
+    {
+      "path": "sapiens/dense/configs/albedo/render_people/sapiens2_0.4b_albedo_render_people-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/albedo/render_people/sapiens2_0.4b_albedo_render_people-1024x768.py",
+      "git_blob_sha1": "ebbd38dab49717a1801256625110ba40892b4da1",
+      "sha256": "b7c5dcba97fea5a601565abe8a725e6c09ff70633d01f7598d7663faa63572cc"
+    },
+    {
+      "path": "sapiens/dense/configs/albedo/render_people/sapiens2_0.8b_albedo_render_people-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/albedo/render_people/sapiens2_0.8b_albedo_render_people-1024x768.py",
+      "git_blob_sha1": "d1a34e1359b818571684501657b5283cc6dac801",
+      "sha256": "8d20f2cd76c5b606f6d800e0eee378edf9c724458a5d677405dfacf20fe3d569"
+    },
+    {
+      "path": "sapiens/dense/configs/albedo/render_people/sapiens2_1b_albedo_render_people-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/albedo/render_people/sapiens2_1b_albedo_render_people-1024x768.py",
+      "git_blob_sha1": "4199adf42b6a30581d22976ee23536f4dfb12e4a",
+      "sha256": "a7b56b9a1b8ac93250016653af72017695e39f45abf49aed05df5a02b8f558fe"
+    },
+    {
+      "path": "sapiens/dense/configs/albedo/render_people/sapiens2_5b_albedo_render_people-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/albedo/render_people/sapiens2_5b_albedo_render_people-1024x768.py",
+      "git_blob_sha1": "abd56d8327fa8922edb2c3074d36fe33ed641b1e",
+      "sha256": "5716ef0d742dd87484efa2cc8d2a1092955f6fbb292176a345d3f2a229e69764"
+    },
+    {
+      "path": "sapiens/dense/configs/matting/gss_p3m_metasim/sapiens2_1b_matting_gss_p3m_metasim-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/matting/gss_p3m_metasim/sapiens2_1b_matting_gss_p3m_metasim-1024x768.py",
+      "git_blob_sha1": "4869273df24572be7ef557e1a112060faca30192",
+      "sha256": "1f7b6e544a8edf6205c95f21d6fa3bb9789ffd175cc40e3a80da28b5e863b948"
+    },
+    {
+      "path": "sapiens/dense/configs/normal/metasim_render_people/sapiens2_0.4b_normal_metasim_render_people-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/normal/metasim_render_people/sapiens2_0.4b_normal_metasim_render_people-1024x768.py",
+      "git_blob_sha1": "0c1b5ddfb333aea8bcce75923d8359093dc0e35b",
+      "sha256": "1967840eb888c8892063df600c1d2de3d6c6d398ff2ec3b1148df47120cdf5ec"
+    },
+    {
+      "path": "sapiens/dense/configs/normal/metasim_render_people/sapiens2_0.8b_normal_metasim_render_people-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/normal/metasim_render_people/sapiens2_0.8b_normal_metasim_render_people-1024x768.py",
+      "git_blob_sha1": "eaf64f4635c457a8ded298326ed61c9647e93a48",
+      "sha256": "5e293d2a925667c411c798d109f1397c4f721b155149e7c7cf662453cfd284fb"
+    },
+    {
+      "path": "sapiens/dense/configs/normal/metasim_render_people/sapiens2_1b_normal_metasim_render_people-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/normal/metasim_render_people/sapiens2_1b_normal_metasim_render_people-1024x768.py",
+      "git_blob_sha1": "bf76d49b8e0a08fda95e7e89ed7268535d7b8c9c",
+      "sha256": "2415566f3cac8db5ceb7694f21e3cd0d2e3237c1739e78c8d983cff3c0727e7b"
+    },
+    {
+      "path": "sapiens/dense/configs/normal/metasim_render_people/sapiens2_5b_normal_metasim_render_people-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/normal/metasim_render_people/sapiens2_5b_normal_metasim_render_people-1024x768.py",
+      "git_blob_sha1": "b2c0b330f08b9787b69defb916fa16e57cb7e10a",
+      "sha256": "79697a6aef0e4192b6ab642b79b4bddd00d23d8d39b68f93d63de31c823c0931"
+    },
+    {
+      "path": "sapiens/dense/configs/pointmap/render_people/sapiens2_0.4b_pointmap_render_people-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/pointmap/render_people/sapiens2_0.4b_pointmap_render_people-1024x768.py",
+      "git_blob_sha1": "88c1d63843e06af873f95fa8aab5c8135bdc4d9e",
+      "sha256": "a8f9a80b42ca9ea3a589651d6481267667ee5ffe7779a89264e63146bc6f03fe"
+    },
+    {
+      "path": "sapiens/dense/configs/pointmap/render_people/sapiens2_0.8b_pointmap_render_people-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/pointmap/render_people/sapiens2_0.8b_pointmap_render_people-1024x768.py",
+      "git_blob_sha1": "34ee2e67d5db5f59611609ce1de196d892fed69d",
+      "sha256": "f5764ee259ee6ea0fc8913b86839191a2f09c03ee443b04a3f2dd847a34959aa"
+    },
+    {
+      "path": "sapiens/dense/configs/pointmap/render_people/sapiens2_1b_pointmap_render_people-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/pointmap/render_people/sapiens2_1b_pointmap_render_people-1024x768.py",
+      "git_blob_sha1": "bc33ffebd352ef7111f5979d71c9ae1c2878fb93",
+      "sha256": "f02a76e41c82a6ba04183fd59abba2524ef163e7fc1359f43d05b99622b95647"
+    },
+    {
+      "path": "sapiens/dense/configs/pointmap/render_people/sapiens2_5b_pointmap_render_people-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/pointmap/render_people/sapiens2_5b_pointmap_render_people-1024x768.py",
+      "git_blob_sha1": "b387ac129731a5d5a76ed8589e0aa7dbbf1dcf2a",
+      "sha256": "be38b1f392bdfc9459f8486245b53295ab6afd53f812e7c1083f6ccd6e104a54"
+    },
+    {
+      "path": "sapiens/dense/configs/seg/shutterstock_goliath/sapiens2_0.4b_seg_shutterstock_goliath-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/seg/shutterstock_goliath/sapiens2_0.4b_seg_shutterstock_goliath-1024x768.py",
+      "git_blob_sha1": "9cb31296e54e6e53e40894f79cda9f0f2cd02797",
+      "sha256": "f4bd201e0293278807e2a8c02e700163972d095df9288beede84aabfee1725d5"
+    },
+    {
+      "path": "sapiens/dense/configs/seg/shutterstock_goliath/sapiens2_0.8b_seg_shutterstock_goliath-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/seg/shutterstock_goliath/sapiens2_0.8b_seg_shutterstock_goliath-1024x768.py",
+      "git_blob_sha1": "253a0201fce497b8df6e6e6870984c2614f87d61",
+      "sha256": "967f27e2a596da57cb87598412197138eb73674d4e83c12ccab73e41c0df738a"
+    },
+    {
+      "path": "sapiens/dense/configs/seg/shutterstock_goliath/sapiens2_1b_seg_shutterstock_goliath-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/seg/shutterstock_goliath/sapiens2_1b_seg_shutterstock_goliath-1024x768.py",
+      "git_blob_sha1": "577569d9bb2129f444d83047cb374b7a0780d679",
+      "sha256": "d33d8802741cb7b0cddc09ac3b2f780a801932bdeb88dc097c22a43996fef61d"
+    },
+    {
+      "path": "sapiens/dense/configs/seg/shutterstock_goliath/sapiens2_5b_seg_shutterstock_goliath-1024x768.py",
+      "upstream_path": "sapiens/dense/configs/seg/shutterstock_goliath/sapiens2_5b_seg_shutterstock_goliath-1024x768.py",
+      "git_blob_sha1": "ce945a09e4b252093b415a25b17c7baaaccb4582",
+      "sha256": "f2da7c5501236a3d2b4bdd3a769a0ad9ba55a15a2f441a055fe28ba439b9efa7"
+    },
+    {
+      "path": "sapiens/dense/scripts/albedo/train/sapiens2_0.4b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/albedo/train/sapiens2_0.4b/node.sh",
+      "git_blob_sha1": "0c25c50a406da0693ad539396caa0e9f67bd9c18",
+      "sha256": "72be23da504af062af53619c71e04f2a7734ff029d863d658380585fe27452ef"
+    },
+    {
+      "path": "sapiens/dense/scripts/albedo/train/sapiens2_0.8b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/albedo/train/sapiens2_0.8b/node.sh",
+      "git_blob_sha1": "07e194bcf0f5363c24ab032a6d69b76bc4cb816f",
+      "sha256": "baf848a06f2a90961680f99e3e12ff76e3773f40a6f7329a51a532cae0cd8098"
+    },
+    {
+      "path": "sapiens/dense/scripts/albedo/train/sapiens2_1b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/albedo/train/sapiens2_1b/node.sh",
+      "git_blob_sha1": "ed6defa544fc403fb1d2bfe45e70b8945901cddb",
+      "sha256": "bf85ab1f3b58cf9617cc185457fbb71af63c633175de0ece73a10ac4f9a7dcf4"
+    },
+    {
+      "path": "sapiens/dense/scripts/albedo/train/sapiens2_5b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/albedo/train/sapiens2_5b/node.sh",
+      "git_blob_sha1": "75f23b7821c45afbda25b39a90841afb3a77f312",
+      "sha256": "73e2490a7afa833928f4d095043874e0df8e1278efbacd6b9623bfc0a1e40011"
+    },
+    {
+      "path": "sapiens/dense/scripts/demo/albedo.sh",
+      "upstream_path": "sapiens/dense/scripts/demo/albedo.sh",
+      "git_blob_sha1": "56b1e78a307517975f31ab325fb46613f7e9e3bb",
+      "sha256": "181307f8d9943790c5f440200e453ef6c011e8ad51aaa413f1b4fb5a8b151d46"
+    },
+    {
+      "path": "sapiens/dense/scripts/demo/matting.sh",
+      "upstream_path": "sapiens/dense/scripts/demo/matting.sh",
+      "git_blob_sha1": "ed570c3cf9beb0913af770b2363608972baebd45",
+      "sha256": "5e60860d18778255251774bdcfa7ed891f2f96e26c6bf5dd34b4022b11c4e02e"
+    },
+    {
+      "path": "sapiens/dense/scripts/demo/normal.sh",
+      "upstream_path": "sapiens/dense/scripts/demo/normal.sh",
+      "git_blob_sha1": "9c0770c4b2c5e523f4e66df63d85516683c8d5c7",
+      "sha256": "addda8d46f7b9a5e7340c77218636cc3968ce7a7b87119efe950d6a0f03c74f0"
+    },
+    {
+      "path": "sapiens/dense/scripts/demo/pointmap.sh",
+      "upstream_path": "sapiens/dense/scripts/demo/pointmap.sh",
+      "git_blob_sha1": "923a93b27061765690cd0a96eda910ea799babdd",
+      "sha256": "c6c0540c0ab085752886344c3a939bcb019592c17ee735be7aa7f9f9b94bb863"
+    },
+    {
+      "path": "sapiens/dense/scripts/demo/seg.sh",
+      "upstream_path": "sapiens/dense/scripts/demo/seg.sh",
+      "git_blob_sha1": "7395560d59c23b1cb4259a89c7990000d948795a",
+      "sha256": "b3465762a9c2cd53d594c0b5dff50a0bb916cdae7ae2d0256e048697bcf9a532"
+    },
+    {
+      "path": "sapiens/dense/scripts/matting/train/sapiens2_1b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/matting/train/sapiens2_1b/node.sh",
+      "git_blob_sha1": "80f2742490b6b03bb2d36faebc922615fa26716b",
+      "sha256": "deb995b8e634a01d7e2a48b4c9bcbc1ff49713714352a48aa0490903661408b5"
+    },
+    {
+      "path": "sapiens/dense/scripts/normal/train/sapiens2_0.4b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/normal/train/sapiens2_0.4b/node.sh",
+      "git_blob_sha1": "c3b6c76a829a662bdfdd00f275ef30c2b2605a8b",
+      "sha256": "a53e2360acd2dcc8b99789231b661566ed226f0fe1c24606353a8f0ef0c5c9a4"
+    },
+    {
+      "path": "sapiens/dense/scripts/normal/train/sapiens2_0.8b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/normal/train/sapiens2_0.8b/node.sh",
+      "git_blob_sha1": "088809281a73dbac6eab6c0982b0bc3d5e14aeba",
+      "sha256": "05bd18a436b531bbd6ef0107a78417e0030b4b72df3ea383dd4c63fa11a0dc1e"
+    },
+    {
+      "path": "sapiens/dense/scripts/normal/train/sapiens2_1b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/normal/train/sapiens2_1b/node.sh",
+      "git_blob_sha1": "06a159cb5004c062fbff2cf434ec9114500512c2",
+      "sha256": "20b21bd045e0eefe88b851a7b515c703bcb03e9a07209c39479eda177a512361"
+    },
+    {
+      "path": "sapiens/dense/scripts/normal/train/sapiens2_5b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/normal/train/sapiens2_5b/node.sh",
+      "git_blob_sha1": "98142cd86a5c7d6fc4734cae81070725ca1fdc7d",
+      "sha256": "c144def4d54c2ace734f48da3985d09144f2f65fd641f477e824fe3837c7cda0"
+    },
+    {
+      "path": "sapiens/dense/scripts/pointmap/train/sapiens2_0.4b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/pointmap/train/sapiens2_0.4b/node.sh",
+      "git_blob_sha1": "724333c700fc22761717e894d928e792f7ba414f",
+      "sha256": "d90fe7b2d457a53e63dd373e53f1da83e3c30fbdc64a8677f050e2619531af56"
+    },
+    {
+      "path": "sapiens/dense/scripts/pointmap/train/sapiens2_0.8b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/pointmap/train/sapiens2_0.8b/node.sh",
+      "git_blob_sha1": "642134e0e0f027021bf7234e17f9b7af18db693f",
+      "sha256": "3cbfd088e1b439f0e5857e7794c6eb919c71aa8eb2a4a7abf1473502e0629f5c"
+    },
+    {
+      "path": "sapiens/dense/scripts/pointmap/train/sapiens2_1b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/pointmap/train/sapiens2_1b/node.sh",
+      "git_blob_sha1": "5f981abf17f8111188fd5a8e0a7501b5f84ad9ec",
+      "sha256": "a4811e1b0b1333a079ba0bd5334653c3c5f5a21247d4991da6a4f4dbcdcffced"
+    },
+    {
+      "path": "sapiens/dense/scripts/pointmap/train/sapiens2_5b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/pointmap/train/sapiens2_5b/node.sh",
+      "git_blob_sha1": "72f51ec1f7a3a988fef83031eadb4d47ed1a1d15",
+      "sha256": "1def916730fe67f374e2e8a22e556ec1a7a44f504165bc2e4b64a60e4dc27fd4"
+    },
+    {
+      "path": "sapiens/dense/scripts/seg/train/sapiens2_0.4b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/seg/train/sapiens2_0.4b/node.sh",
+      "git_blob_sha1": "3a33f5b77e9ef8685b52de2c9ee3de5f858cf330",
+      "sha256": "ea8cb816147c27984e57e685e391d315e1d4d2985cba0b478ca984cfa02a7542"
+    },
+    {
+      "path": "sapiens/dense/scripts/seg/train/sapiens2_0.8b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/seg/train/sapiens2_0.8b/node.sh",
+      "git_blob_sha1": "9d813be7be84b3b4d309c97070bc6cf3592472a1",
+      "sha256": "637f14f711745345a90e71a9b98c9e513a561b6f7eafe6de2f523ecf91e32cff"
+    },
+    {
+      "path": "sapiens/dense/scripts/seg/train/sapiens2_1b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/seg/train/sapiens2_1b/node.sh",
+      "git_blob_sha1": "40f2a41d3ab1c1db7682cbbe68028dece324baac",
+      "sha256": "b80b5899130b8533ba6b1f7215db52ac7674a1b3d5b970badc30d50447c1569e"
+    },
+    {
+      "path": "sapiens/dense/scripts/seg/train/sapiens2_5b/node.sh",
+      "upstream_path": "sapiens/dense/scripts/seg/train/sapiens2_5b/node.sh",
+      "git_blob_sha1": "5f16fa27316ddaafd67208614b65fe24311f5707",
+      "sha256": "32960273af24d6ed12716e4566e0ed97c8841fd2a47b6093bc4d10afe19ae421"
+    },
+    {
+      "path": "sapiens/dense/src/__init__.py",
+      "upstream_path": "sapiens/dense/src/__init__.py",
+      "git_blob_sha1": "4240383db442f76b76bfe6eca0390e1f7a1c99bf",
+      "sha256": "a7cf4775e80693f551277dbef90e8092343dcc4871318b8b981fad180ad25833"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/__init__.py",
+      "upstream_path": "sapiens/dense/src/datasets/__init__.py",
+      "git_blob_sha1": "8505781bee8f2e467757dbb2727f48005e6bc102",
+      "sha256": "5bd54479b90a33040e71ce7cacd8739a7892ee6c474856478bd8fe981cdec241"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/albedo/__init__.py",
+      "upstream_path": "sapiens/dense/src/datasets/albedo/__init__.py",
+      "git_blob_sha1": "69af87c4125a01b4275f90b54779a4dc6643c2d2",
+      "sha256": "f17897df37c66d1c0fe289b671994aeb6384254830d1bd416d72521278a22249"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/albedo/albedo_base_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/albedo/albedo_base_dataset.py",
+      "git_blob_sha1": "2d552ad371ccbaf9698f05cb3b351743263ee9e2",
+      "sha256": "9c07d320e13b16f125c05decf4c95de0b5fd5dda4abb8e70110c12b0f6818dfa"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/albedo/albedo_render_people_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/albedo/albedo_render_people_dataset.py",
+      "git_blob_sha1": "1b2edcc5f989083484fcbc66ef71a3153faf44cd",
+      "sha256": "d345868050fecb130b8cd0ad17cf731b8c59744925f5005aba7ffa4040bd40a0"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/matting/__init__.py",
+      "upstream_path": "sapiens/dense/src/datasets/matting/__init__.py",
+      "git_blob_sha1": "910856682ee2df148e5aa8bac17db35339c9f4a0",
+      "sha256": "9190042edbb46f2fbe82309858bb801777a404ffb7a01d906614b0d87845c08a"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/matting/matting_base_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/matting/matting_base_dataset.py",
+      "git_blob_sha1": "9777add3686399b83572ffc40374e5430e6e3b61",
+      "sha256": "5618a5ea135b92242c0d97bde3a555d171f949c4b703ab592456175106770470"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/matting/matting_gss_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/matting/matting_gss_dataset.py",
+      "git_blob_sha1": "85e2989c994ddbd860ddab967a7adabd4329dc5d",
+      "sha256": "50782170069b9cf863cd16648e7beaf81e8081faeba60ccbddb19f2bf86b58e3"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/normal/__init__.py",
+      "upstream_path": "sapiens/dense/src/datasets/normal/__init__.py",
+      "git_blob_sha1": "f54270e9a40117af486d1187a64bb42a657cc906",
+      "sha256": "cc86e24f8fabc433c238343d51e916d239be5baf6b6045e4457ff959559b0bec"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/normal/normal_base_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/normal/normal_base_dataset.py",
+      "git_blob_sha1": "e3839bc13b97a993272cb5cc87e0cefde9f0a168",
+      "sha256": "01d22f45ba19b9962c90e04999f64fad11db3ea57deb14445f794af003bcd7bb"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/normal/normal_hi4d_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/normal/normal_hi4d_dataset.py",
+      "git_blob_sha1": "47167361cb8dbc95e6274fc208030ca68e199adf",
+      "sha256": "5a13091506822424867d9f134f13571f55e2bbd2af87bcaddf58c830a13d6db1"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/normal/normal_metasim_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/normal/normal_metasim_dataset.py",
+      "git_blob_sha1": "8e885333f4a8a1c6e76ae4acf187365cd9f29746",
+      "sha256": "a92815782a78f04b26d66333aeb22d951b968f2249b11393648d4c842d2c3741"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/normal/normal_render_people_body_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/normal/normal_render_people_body_dataset.py",
+      "git_blob_sha1": "7e9e30417c729ea7a362c2e76b76601cc548cbfb",
+      "sha256": "bbf69e09aeeef4be0ab830ab71d3d038608e5ef856f1c806197396106fd077d1"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/normal/normal_render_people_multihuman_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/normal/normal_render_people_multihuman_dataset.py",
+      "git_blob_sha1": "4b1c2d79467a43f936aec93ad6b7d9ef4cf9598c",
+      "sha256": "483295f9e005e22a83a3e4705ff2bbb0090c6b9c347ff5c695205ef1bd84894c"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/normal/normal_thuman_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/normal/normal_thuman_dataset.py",
+      "git_blob_sha1": "7a963de600d25251f8f6712b2f556af0e440d794",
+      "sha256": "9cbf1002d70b1acefa4dfd11cb7aeaeceea78be20ae9e9aad7170e90ab1be569"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/pointmap/__init__.py",
+      "upstream_path": "sapiens/dense/src/datasets/pointmap/__init__.py",
+      "git_blob_sha1": "93537aa93c2c5ce6e370627ad0826dfdc5234d15",
+      "sha256": "03b47b9e1d8390e87bd0a308c180b9f053382eff3fcdc14481bec6e3d2ff6e97"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/pointmap/pointmap_base_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/pointmap/pointmap_base_dataset.py",
+      "git_blob_sha1": "532ae792dd4ef7c9271c03de1044b161fd3daaf4",
+      "sha256": "12b9d4ec445f73d0f17ccdb693fa3179325a994df50babd0471514940a7e65f3"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/pointmap/pointmap_render_people_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/pointmap/pointmap_render_people_dataset.py",
+      "git_blob_sha1": "30c76fefa2999beed15d806587b14b3ebeeee6a5",
+      "sha256": "cae197ffaae028118f39561455230f4df7a072db0f2f9be62809350411c5eec9"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/seg/__init__.py",
+      "upstream_path": "sapiens/dense/src/datasets/seg/__init__.py",
+      "git_blob_sha1": "248c95735ba3f56bde8a639263cda5d4b14b70b8",
+      "sha256": "c73b83f4de281910ad7f71efc39c6896009f7c21ea0f70757dfa0706c153fe15"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/seg/seg_base_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/seg/seg_base_dataset.py",
+      "git_blob_sha1": "185d3ebadd9641eb0ce2644dfd5d18fe37587da6",
+      "sha256": "9ab6e57a2a84e03bd815fe75f3586346993ee45f8fe142c685de4fbfc0186231"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/seg/seg_dome_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/seg/seg_dome_dataset.py",
+      "git_blob_sha1": "04cbef31e546a69a89f179f33d3c119f4ef6f3be",
+      "sha256": "d0ad6f5bcf66f55f2fe9ecfad2ed45d52b289f71b389812131b2a0dce15ea8d0"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/seg/seg_internal_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/seg/seg_internal_dataset.py",
+      "git_blob_sha1": "645bf494eaaee2f52bc254a01c082770449c8f87",
+      "sha256": "563724d1446bbc7b9ded7586eb940b5979b47741c63d06c45918065dd388fb23"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/seg/seg_shutterstock_dataset.py",
+      "upstream_path": "sapiens/dense/src/datasets/seg/seg_shutterstock_dataset.py",
+      "git_blob_sha1": "c6c8faed9084a7dcda3a2338c5ad0243ece02ed5",
+      "sha256": "cc072a74cac2b9d7d6d9ee2845184de44832405975928e497e46e5348f15ab9f"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/seg/seg_utils.py",
+      "upstream_path": "sapiens/dense/src/datasets/seg/seg_utils.py",
+      "git_blob_sha1": "1b4d6c36fb1acc8482341f754f5f503ffc4cb3eb",
+      "sha256": "6864218890e8aa15a8a6bc5d1ddc6658dd6a591a963936ab38abc18d49f3ba11"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/transforms/__init__.py",
+      "upstream_path": "sapiens/dense/src/datasets/transforms/__init__.py",
+      "git_blob_sha1": "f829921adb0c1c2c9344b5e33c4aa9dfcd5bedb3",
+      "sha256": "5e3450e26a6a0af873344e1e0e042f21754198511e647651820383e705f3ae1c"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/transforms/albedo_transforms.py",
+      "upstream_path": "sapiens/dense/src/datasets/transforms/albedo_transforms.py",
+      "git_blob_sha1": "393081538c19ef3c3889c362dfc92ddd20500f9e",
+      "sha256": "8da9bebb47def17d57e312ea7db895b20de98dbd969546435586065d53d3298a"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/transforms/matting_transforms.py",
+      "upstream_path": "sapiens/dense/src/datasets/transforms/matting_transforms.py",
+      "git_blob_sha1": "1b4419b94f46b14e2dfdda39166f33a099ea183c",
+      "sha256": "1607babbf20b52800dceaa214d22950d6285b03ca640f1d46c0171b2b9154d38"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/transforms/normal_transforms.py",
+      "upstream_path": "sapiens/dense/src/datasets/transforms/normal_transforms.py",
+      "git_blob_sha1": "94ce8915c7a3ae5abf7cc518908c0e794a2fa3a1",
+      "sha256": "c8ff7d08d54196b85a5468c4a48f4629dec42dd066c2206c09e0465c47be4251"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/transforms/pointmap_transforms.py",
+      "upstream_path": "sapiens/dense/src/datasets/transforms/pointmap_transforms.py",
+      "git_blob_sha1": "6fa4feb1aead0e86e99546ae326e9dda73e3eef5",
+      "sha256": "a0727aac90442ef891b590ee39f43ba7c7fc3718fe9d97d2b16afe0c842245e9"
+    },
+    {
+      "path": "sapiens/dense/src/datasets/transforms/seg_transforms.py",
+      "upstream_path": "sapiens/dense/src/datasets/transforms/seg_transforms.py",
+      "git_blob_sha1": "8d42d47856e1e1288c8859164062101658b23a51",
+      "sha256": "5a3bbff03d31574ec186dcc37a2d456c90a8a321e935ddaf7eb9cf02489d979b"
+    },
+    {
+      "path": "sapiens/dense/src/evaluators/__init__.py",
+      "upstream_path": "sapiens/dense/src/evaluators/__init__.py",
+      "git_blob_sha1": "fe97169dcd6713ae9829afc7cec1511aae34c444",
+      "sha256": "1a0e187387926a26edfd462a1bba759e1d20c74de43e69bc2e75aeb77745339c"
+    },
+    {
+      "path": "sapiens/dense/src/evaluators/albedo_evaluator.py",
+      "upstream_path": "sapiens/dense/src/evaluators/albedo_evaluator.py",
+      "git_blob_sha1": "133037eed63ffac6920dfb6eac65b2e6d1e7055c",
+      "sha256": "28b2b32b759d321adca87650f6f472ebf9428086899ba3687e8d36eadf75d091"
+    },
+    {
+      "path": "sapiens/dense/src/evaluators/matting_evaluator.py",
+      "upstream_path": "sapiens/dense/src/evaluators/matting_evaluator.py",
+      "git_blob_sha1": "1ada64537393b7a1af3afa6275dfad479f76a43a",
+      "sha256": "32ba7c3eac850f6152321e305f1f9a72b8caf066bf4e1e1effffe0e039d02343"
+    },
+    {
+      "path": "sapiens/dense/src/evaluators/normal_evaluator.py",
+      "upstream_path": "sapiens/dense/src/evaluators/normal_evaluator.py",
+      "git_blob_sha1": "2ef3297a7f1debcc6f36b93004d8fb74b13804de",
+      "sha256": "9ba6df809b304590a3c5a56f98074d286b6eab7d0810a6b33d810270b61572e8"
+    },
+    {
+      "path": "sapiens/dense/src/evaluators/pointmap_evaluator.py",
+      "upstream_path": "sapiens/dense/src/evaluators/pointmap_evaluator.py",
+      "git_blob_sha1": "4f36ce8bbfb8352187d1a3327bb162d04afcbc6a",
+      "sha256": "9357859542393cd7aadca8b053c4204134757dc73d782f3335a00c23c48e2351"
+    },
+    {
+      "path": "sapiens/dense/src/evaluators/seg_evaluator.py",
+      "upstream_path": "sapiens/dense/src/evaluators/seg_evaluator.py",
+      "git_blob_sha1": "80fc9b4a8b78cc660217da1a30c9de13a469d536",
+      "sha256": "140720120f07ebb1178730f2cfa1d90d25090d76fea22d05bd40a73ad39d740d"
+    },
+    {
+      "path": "sapiens/dense/src/models/__init__.py",
+      "upstream_path": "sapiens/dense/src/models/__init__.py",
+      "git_blob_sha1": "f7cc0bef718fe87be4c8419b261ca639ccd950fb",
+      "sha256": "2e2a92a977d885485238377e199781d6d230d590b659664e8d699a85361d4769"
+    },
+    {
+      "path": "sapiens/dense/src/models/core/__init__.py",
+      "upstream_path": "sapiens/dense/src/models/core/__init__.py",
+      "git_blob_sha1": "69773e2151b29523e731a00e9c6bb5bf85aaa240",
+      "sha256": "475e38561c71041cdeed8a3ea0d0d5c68b1e1bfd42b828e87946811c5ead8d01"
+    },
+    {
+      "path": "sapiens/dense/src/models/core/albedo_estimator.py",
+      "upstream_path": "sapiens/dense/src/models/core/albedo_estimator.py",
+      "git_blob_sha1": "08e988a73d287ea050e48bd5e7cb6f5f3675a903",
+      "sha256": "98b001f8243aade72d12b88645f0425cc1d8e728455360f92c66536bd568f4e5"
+    },
+    {
+      "path": "sapiens/dense/src/models/core/matting_estimator.py",
+      "upstream_path": "sapiens/dense/src/models/core/matting_estimator.py",
+      "git_blob_sha1": "2170bc8c9d43592840e7c36963bd58132c695776",
+      "sha256": "2c83bd13a4a60f7ddb3c349b02bb2ee979a4114f183e6594d589ce7ce578386f"
+    },
+    {
+      "path": "sapiens/dense/src/models/core/normal_estimator.py",
+      "upstream_path": "sapiens/dense/src/models/core/normal_estimator.py",
+      "git_blob_sha1": "0cd75caf91691ea7630eb449179c37ed3fbec6b9",
+      "sha256": "32a8208f302208c0004f3e31919dc694446c613e7b82850e756526c3e4159727"
+    },
+    {
+      "path": "sapiens/dense/src/models/core/pointmap_estimator.py",
+      "upstream_path": "sapiens/dense/src/models/core/pointmap_estimator.py",
+      "git_blob_sha1": "410f77477426805c81099fdbf04037ca57f17caa",
+      "sha256": "af367ca7b1e769cde43a091bed06dc34a3b67fd7a81b97445042a14e55b7a754"
+    },
+    {
+      "path": "sapiens/dense/src/models/core/seg_estimator.py",
+      "upstream_path": "sapiens/dense/src/models/core/seg_estimator.py",
+      "git_blob_sha1": "321fe0a99ed3727e28be1dd5a8ea1b50ee4b14c3",
+      "sha256": "fe36b9b810fc26851fe22fd1c54eca49ea3bba58263842e3789b3b8a94a99b40"
+    },
+    {
+      "path": "sapiens/dense/src/models/heads/__init__.py",
+      "upstream_path": "sapiens/dense/src/models/heads/__init__.py",
+      "git_blob_sha1": "8b6a66dbeae59b33dbdd8b3aa699cb7a9b566d52",
+      "sha256": "e2923ac71e757b88fc5653f15ccc7ed899a7b9e9cd795f2fee5f392ef95d3903"
+    },
+    {
+      "path": "sapiens/dense/src/models/heads/albedo_head.py",
+      "upstream_path": "sapiens/dense/src/models/heads/albedo_head.py",
+      "git_blob_sha1": "5b5ff63ccbc943e2cf11ef253a6e74595b6e65b2",
+      "sha256": "6baff020f682d33b0c242abd9a57aa8032d6d7377964c36c4acf7d18258619b2"
+    },
+    {
+      "path": "sapiens/dense/src/models/heads/matting_head.py",
+      "upstream_path": "sapiens/dense/src/models/heads/matting_head.py",
+      "git_blob_sha1": "e6ea92f3cfc9585cad3ecaecd3b2f78568a9ef9f",
+      "sha256": "cc1c0bdcf273c86aa7cc3c8f23ba2dd6213fb602de7100e37bb64b4bc0603e97"
+    },
+    {
+      "path": "sapiens/dense/src/models/heads/normal_head.py",
+      "upstream_path": "sapiens/dense/src/models/heads/normal_head.py",
+      "git_blob_sha1": "d1310fa48aca82f2aece474d102a6a27a9b27853",
+      "sha256": "c939bf10956c079309c923bf96683c431e76400cd1bb00ea88a4ebc8a55fb4e5"
+    },
+    {
+      "path": "sapiens/dense/src/models/heads/pointmap_head.py",
+      "upstream_path": "sapiens/dense/src/models/heads/pointmap_head.py",
+      "git_blob_sha1": "c3de93f79058610ec93b7072a16af3505032196c",
+      "sha256": "f191f1f42d7526902229134700ac934e7de22e959ac88617621a4ea982af2409"
+    },
+    {
+      "path": "sapiens/dense/src/models/heads/seg_head.py",
+      "upstream_path": "sapiens/dense/src/models/heads/seg_head.py",
+      "git_blob_sha1": "95ca1dcb72df511246891790509adbee4fd8c245",
+      "sha256": "0257e027101c0695fa4caebe49ea1924aef614f33e56b48ebca99308c7fa1dc8"
+    },
+    {
+      "path": "sapiens/dense/src/models/init_model.py",
+      "upstream_path": "sapiens/dense/src/models/init_model.py",
+      "git_blob_sha1": "03b9201a9e35c0c70ac31a5dada88bac7a6a2112",
+      "sha256": "5cd24cbea03c2f7381b853067fc8d9ed82ff6218a87a0ff8da711644a4d77331"
+    },
+    {
+      "path": "sapiens/dense/src/models/losses/__init__.py",
+      "upstream_path": "sapiens/dense/src/models/losses/__init__.py",
+      "git_blob_sha1": "1012b145697615eeaaef4f5fa9d66fc55e7c48d0",
+      "sha256": "d8b818384e2ec24a55aa97f0bbceb6b4dc333a4abcb7530a74d77ba62e21308f"
+    },
+    {
+      "path": "sapiens/dense/src/models/losses/albedo_loss.py",
+      "upstream_path": "sapiens/dense/src/models/losses/albedo_loss.py",
+      "git_blob_sha1": "91485f5759c99759da879600044b8e97200fc952",
+      "sha256": "3fcf865bd211863e9e91281ed14e3985cf9b5ab6b20df1da53f9b424068c9d8b"
+    },
+    {
+      "path": "sapiens/dense/src/models/losses/l1_loss.py",
+      "upstream_path": "sapiens/dense/src/models/losses/l1_loss.py",
+      "git_blob_sha1": "ee624c59f9f17e394813ada4d1814c9739be910a",
+      "sha256": "d88bd90ee4d50e560c85fe9b91fb410ac155ca0c7812bbf4a1099d65b4e1eeaa"
+    },
+    {
+      "path": "sapiens/dense/src/models/losses/matting_loss.py",
+      "upstream_path": "sapiens/dense/src/models/losses/matting_loss.py",
+      "git_blob_sha1": "f1813324ec9e06421f2414bdccb59e10a469442f",
+      "sha256": "34f4cf40f29c1e926835f6d264a91e8c830b5fd288b1c5757dc819655130eca3"
+    },
+    {
+      "path": "sapiens/dense/src/models/losses/normal_loss.py",
+      "upstream_path": "sapiens/dense/src/models/losses/normal_loss.py",
+      "git_blob_sha1": "51bfc8aff20980175d3b54e46dba8e7a7e6d9605",
+      "sha256": "1dcc4fe4f975eee83dee234c3cbadf159d4615ae46586dc9266d950930ae1eac"
+    },
+    {
+      "path": "sapiens/dense/src/models/losses/pointmap_loss.py",
+      "upstream_path": "sapiens/dense/src/models/losses/pointmap_loss.py",
+      "git_blob_sha1": "22dd93ab4504ebaae6712d752a72957d8c46bfa7",
+      "sha256": "1c870f3eb8db1488d39d7825da2214aff2a682cb488e46fa586abb596082dc4c"
+    },
+    {
+      "path": "sapiens/dense/src/models/losses/seg_loss.py",
+      "upstream_path": "sapiens/dense/src/models/losses/seg_loss.py",
+      "git_blob_sha1": "b47ab9fcb6a4d7403be2a4be479d10f1a1a630ab",
+      "sha256": "08aae742a4374b90e1a457015c86f3c132efe1f939c845beb7e0874e9efcd4dc"
+    },
+    {
+      "path": "sapiens/dense/src/models/losses/silog_loss.py",
+      "upstream_path": "sapiens/dense/src/models/losses/silog_loss.py",
+      "git_blob_sha1": "145844fd0eb7fb2b2b3d7d9f3c97c00b372ff52b",
+      "sha256": "8d88fa19968784a3bcaa0010db388a25685046aea392465e6883b5dad434b728"
+    },
+    {
+      "path": "sapiens/dense/src/models/losses/utils.py",
+      "upstream_path": "sapiens/dense/src/models/losses/utils.py",
+      "git_blob_sha1": "85ca3590b6a3e2123e84cc573ea5bddd80c264c8",
+      "sha256": "236c2b925206d90815d722da03d93a35adf883515d5585e97d35ce0fc80e9e27"
+    },
+    {
+      "path": "sapiens/dense/src/visualizers/__init__.py",
+      "upstream_path": "sapiens/dense/src/visualizers/__init__.py",
+      "git_blob_sha1": "4fc9130b7ddfb858b25ee0f99182d102edb7a7fb",
+      "sha256": "cba636e98de2b176e050dc79099da761af1fc2623290b263c853f9cfa944e9f7"
+    },
+    {
+      "path": "sapiens/dense/src/visualizers/albedo_visualizer.py",
+      "upstream_path": "sapiens/dense/src/visualizers/albedo_visualizer.py",
+      "git_blob_sha1": "b6d7392eccfb85b051c23ca5f7c5af76a19585bc",
+      "sha256": "b2eae6fd2fec6ef5ead870105437164ff4f1de3a380b04e92215be2cfd2aec18"
+    },
+    {
+      "path": "sapiens/dense/src/visualizers/matting_visualizer.py",
+      "upstream_path": "sapiens/dense/src/visualizers/matting_visualizer.py",
+      "git_blob_sha1": "ad1fd24bc5eb7e2d5903ef6a22f8eea441720fb1",
+      "sha256": "0d5e2c71452f3c807f277dc9c7c8a9a474efb16e1b7ed9fa1e7fe2d47b00a2ef"
+    },
+    {
+      "path": "sapiens/dense/src/visualizers/normal_visualizer.py",
+      "upstream_path": "sapiens/dense/src/visualizers/normal_visualizer.py",
+      "git_blob_sha1": "eecc876e40e1299e6db69922f851526592592350",
+      "sha256": "152649d65588a9da6d245c18d266ad63470e50fa9ec021aad52e56946d2df149"
+    },
+    {
+      "path": "sapiens/dense/src/visualizers/pointmap_visualizer.py",
+      "upstream_path": "sapiens/dense/src/visualizers/pointmap_visualizer.py",
+      "git_blob_sha1": "5b1a504874e43128b7c3100beb94c5899a29fc3e",
+      "sha256": "396fa7d4a44d84d8aa232f79b3105035d5e3d5e0249bb35b822b0f2f8e996431"
+    },
+    {
+      "path": "sapiens/dense/src/visualizers/seg_visualizer.py",
+      "upstream_path": "sapiens/dense/src/visualizers/seg_visualizer.py",
+      "git_blob_sha1": "f6b8f884dace0782a9e88cb2e966efb86801a105",
+      "sha256": "4c2109efccd066b422788e97b503b48f13372b5bae4efa5cb98638c8a7b9598d"
+    },
+    {
+      "path": "sapiens/dense/tools/deployment/pytorch2torchscript.py",
+      "upstream_path": "sapiens/dense/tools/deployment/pytorch2torchscript.py",
+      "git_blob_sha1": "48db755ef71902efc2465b06e24a8c7883ba35aa",
+      "sha256": "813d14372228cbba67f3a90ae560f48ced7185eeadc4049d928711f6d4ef8278"
+    },
+    {
+      "path": "sapiens/dense/tools/deployment/torch_optimization.py",
+      "upstream_path": "sapiens/dense/tools/deployment/torch_optimization.py",
+      "git_blob_sha1": "1b234953da716f47e04d5448c81bf138ea2998bd",
+      "sha256": "4060354d6dcf4a7715e3aa6f379073e0db24514b62fc956bb67ba81014f7657e"
+    },
+    {
+      "path": "sapiens/dense/tools/dist_test.sh",
+      "upstream_path": "sapiens/dense/tools/dist_test.sh",
+      "git_blob_sha1": "06fe6c67e46c4ffc2458d561c93465782ba49399",
+      "sha256": "15331c2b980ee736afe422efa8952594d2831ad51716dc212354092d93557022"
+    },
+    {
+      "path": "sapiens/dense/tools/dist_train.sh",
+      "upstream_path": "sapiens/dense/tools/dist_train.sh",
+      "git_blob_sha1": "c5e50b63e5e3208c89e7ea6420da7c1838c33b85",
+      "sha256": "deb1b6568642da1caf3faaceffc0fd9b39f4c93d1833a1899ae796b3e78dbcfc"
+    },
+    {
+      "path": "sapiens/dense/tools/test.py",
+      "upstream_path": "sapiens/dense/tools/test.py",
+      "git_blob_sha1": "95e926ed9982c03b16712c66fc34047851a16b78",
+      "sha256": "1f6db8090f44a1110280526f8600d85b83f37332f64bc0cef42fdd8446afd0ea"
+    },
+    {
+      "path": "sapiens/dense/tools/train.py",
+      "upstream_path": "sapiens/dense/tools/train.py",
+      "git_blob_sha1": "3c918a6fb689976814b361afaee3a45eeb61ca00",
+      "sha256": "b1980231130b636985ff390c4a431c49a5139346db9fc014280b608d36bb3ecc"
+    },
+    {
+      "path": "sapiens/dense/tools/vis/vis_albedo.py",
+      "upstream_path": "sapiens/dense/tools/vis/vis_albedo.py",
+      "git_blob_sha1": "494d2f43c6792ae4208891caf8d906e5aae04038",
+      "sha256": "9a29d8dba0f90a3f33d96f1547352a9582483a2682a421513f430200e9666e49"
+    },
+    {
+      "path": "sapiens/dense/tools/vis/vis_matting.py",
+      "upstream_path": "sapiens/dense/tools/vis/vis_matting.py",
+      "git_blob_sha1": "260604adc948cd9de4e4b6c8547c7cc7001d5829",
+      "sha256": "afef957779d6a65ab19d1df315585aa9b99393449318d1829c6db908bb98de3d"
+    },
+    {
+      "path": "sapiens/dense/tools/vis/vis_normal.py",
+      "upstream_path": "sapiens/dense/tools/vis/vis_normal.py",
+      "git_blob_sha1": "c267bf967c135b71c3c388768f57d1e3a59dcb62",
+      "sha256": "fa122004159ec338f891712681272b7d4a7d37975bed5e1ec4eb10effe910ee8"
+    },
+    {
+      "path": "sapiens/dense/tools/vis/vis_pointmap.py",
+      "upstream_path": "sapiens/dense/tools/vis/vis_pointmap.py",
+      "git_blob_sha1": "e6ac81ec3b27bb3a07603d9915f645e71421f6e0",
+      "sha256": "d21e288dfabe19b769702670e4bf90f222ddd76f8216f8c2c4aef5057e7a9039"
+    },
+    {
+      "path": "sapiens/dense/tools/vis/vis_seg.py",
+      "upstream_path": "sapiens/dense/tools/vis/vis_seg.py",
+      "git_blob_sha1": "0337d84d8abc58f20497c221f471baf3970bfc88",
+      "sha256": "ec4829a1737998c90d8dfb337c49801da6ee2e595d1b18ae4adfe65af3b51bf9"
+    },
+    {
+      "path": "sapiens/engine/__init__.py",
+      "upstream_path": "sapiens/engine/__init__.py",
+      "git_blob_sha1": "c3377db59421ab3387ba875e3bd41b9f6ab27603",
+      "sha256": "cfb4b318f62661497a8c67d7e0760d4c475c57104b31b94b864d83e4ae2cf10b"
+    },
+    {
+      "path": "sapiens/engine/config.py",
+      "upstream_path": "sapiens/engine/config.py",
+      "git_blob_sha1": "c8bd8d296c0ff334a0c7c7c06929080404d10f9b",
+      "sha256": "cd4d90a47726e83b9cc99219d95129c54158a72c80055d377fdc5af044cd50aa"
+    },
+    {
+      "path": "sapiens/engine/datasets/__init__.py",
+      "upstream_path": "sapiens/engine/datasets/__init__.py",
+      "git_blob_sha1": "acea85b9e795aa9ebeaa26a09b03916fbcf9f7ad",
+      "sha256": "c3a051bd77034b4c5ebfda02ff17415334ff926a72c41627df04d51d549abd86"
+    },
+    {
+      "path": "sapiens/engine/datasets/base_dataset.py",
+      "upstream_path": "sapiens/engine/datasets/base_dataset.py",
+      "git_blob_sha1": "b6f95e9888413d08e62be228ddeb816aa5983da6",
+      "sha256": "1a09e12ab050516a26ba1e061f404df8e673568f9d41fe07cfbb265cf9738711"
+    },
+    {
+      "path": "sapiens/engine/datasets/combined_dataset.py",
+      "upstream_path": "sapiens/engine/datasets/combined_dataset.py",
+      "git_blob_sha1": "548ed0264501faeb5ffce188a0a82794754e0e57",
+      "sha256": "f3bc0a764dc4004ecbef3caa60a5657d2d82269d98063ff27436a446019c06fa"
+    },
+    {
+      "path": "sapiens/engine/datasets/data_preprocessors/__init__.py",
+      "upstream_path": "sapiens/engine/datasets/data_preprocessors/__init__.py",
+      "git_blob_sha1": "6949c3d7a22416dee0663ed9112b36628f63baee",
+      "sha256": "299c4089b820ab2080cd8e77861c30b98551713d8e7d93597be2c06447337665"
+    },
+    {
+      "path": "sapiens/engine/datasets/data_preprocessors/base_preprocessor.py",
+      "upstream_path": "sapiens/engine/datasets/data_preprocessors/base_preprocessor.py",
+      "git_blob_sha1": "85b47ac20d6fc0d22a4c0228decff63b2206cba7",
+      "sha256": "dfb442435c6a835447ea9ef60422ce5789a89103cc64c0eb5385d9a58e1de027"
+    },
+    {
+      "path": "sapiens/engine/datasets/data_preprocessors/image_preprocessor.py",
+      "upstream_path": "sapiens/engine/datasets/data_preprocessors/image_preprocessor.py",
+      "git_blob_sha1": "de3314cc2aefbc2742333af46ee03caa0ed6c82f",
+      "sha256": "0fecebc7ac0cbd9d116251b42d07f59840ce070419726535b3f2d6836999dc4d"
+    },
+    {
+      "path": "sapiens/engine/datasets/transforms/__init__.py",
+      "upstream_path": "sapiens/engine/datasets/transforms/__init__.py",
+      "git_blob_sha1": "a1f8ec957f8e5a1dd78a84f649d51b8dbf1dbbe3",
+      "sha256": "4d22b7847f3d927c90b984927018658f82bbb3adec44805e566ece24f5033508"
+    },
+    {
+      "path": "sapiens/engine/datasets/transforms/base_transform.py",
+      "upstream_path": "sapiens/engine/datasets/transforms/base_transform.py",
+      "git_blob_sha1": "4728e752e9204397ac89ee3da47d83c6c490bfcb",
+      "sha256": "826e27798c15234442fe23a2b89de4783c8e9a2729d9b85e8540824773995a82"
+    },
+    {
+      "path": "sapiens/engine/datasets/transforms/common_transforms.py",
+      "upstream_path": "sapiens/engine/datasets/transforms/common_transforms.py",
+      "git_blob_sha1": "082e3cbfe673c251109aef5767c5eb8d5995baaa",
+      "sha256": "1d5ef5e15b568653b3cf09ca03eb786760254d2b3db33d4699beb225ab97a1a1"
+    },
+    {
+      "path": "sapiens/engine/evaluators/__init__.py",
+      "upstream_path": "sapiens/engine/evaluators/__init__.py",
+      "git_blob_sha1": "f19020eb66d2783207a825eb64801beb9fc5feea",
+      "sha256": "11a51b71f3e58c34c8db4178826314d841ab8835fd48ec0b28061d914a4fe109"
+    },
+    {
+      "path": "sapiens/engine/evaluators/base_evaluator.py",
+      "upstream_path": "sapiens/engine/evaluators/base_evaluator.py",
+      "git_blob_sha1": "bb880d5b96a9dfd10c812cc782314f6a47b4ad73",
+      "sha256": "ac6cc455a4b0ece508d045bc94b0a5325a4b29344fba35620697ca29979a5cd2"
+    },
+    {
+      "path": "sapiens/engine/evaluators/eval_collate.py",
+      "upstream_path": "sapiens/engine/evaluators/eval_collate.py",
+      "git_blob_sha1": "5a4bd5577d667fc7db7c4f21790a8a2397e76dd7",
+      "sha256": "a56f0dce146b6f9c2c9c914c4ba450d3defdb72d9a56cba0018e79102bf96719"
+    },
+    {
+      "path": "sapiens/engine/logger.py",
+      "upstream_path": "sapiens/engine/logger.py",
+      "git_blob_sha1": "f9d33bc6d1daccae77d62c72df809ad70e3b54f2",
+      "sha256": "89342ea0cc77155993e659f8f131d573dab9f78eafff461b6d0c34c5bb803050"
+    },
+    {
+      "path": "sapiens/engine/models/__init__.py",
+      "upstream_path": "sapiens/engine/models/__init__.py",
+      "git_blob_sha1": "1532c81c3da3dc0eb01028db208a77403aae0cdc",
+      "sha256": "76dabcc7f2f5e4d0d039b773c9a1051a587eab4daa11fb3ce88d192bd8a25114"
+    },
+    {
+      "path": "sapiens/engine/models/base_model.py",
+      "upstream_path": "sapiens/engine/models/base_model.py",
+      "git_blob_sha1": "3933dbe0b513a32d8c67e9d90a51a98bb47f3f14",
+      "sha256": "76520693e7c67402d5e87246101591a197b72147589a8b0da1481d1d9efbad49"
+    },
+    {
+      "path": "sapiens/engine/optim/__init__.py",
+      "upstream_path": "sapiens/engine/optim/__init__.py",
+      "git_blob_sha1": "ffa28a16e777b02cae577c64e473e442e5549c1a",
+      "sha256": "d2d8056ee90ddc2430b9dfb3030bac01133a8b96659355d5a3c06e02dbf78ab9"
+    },
+    {
+      "path": "sapiens/engine/optim/lr_scheduler.py",
+      "upstream_path": "sapiens/engine/optim/lr_scheduler.py",
+      "git_blob_sha1": "30514048e738e847383954b43545711c112d176f",
+      "sha256": "d500793c5618edce004a90b53a27a83ec97e90069ec30f075ffaae3096158c3a"
+    },
+    {
+      "path": "sapiens/engine/optim/optimizer.py",
+      "upstream_path": "sapiens/engine/optim/optimizer.py",
+      "git_blob_sha1": "989ee34e2c71146438d18e1e6f8f0ab32545b1fc",
+      "sha256": "fcc251e79e6352ccfcf3e6c4223dd996c736779041e497589daf91a055481e6a"
+    },
+    {
+      "path": "sapiens/engine/runners/__init__.py",
+      "upstream_path": "sapiens/engine/runners/__init__.py",
+      "git_blob_sha1": "106e7b10d1b330327e59787795eeced9bbbcccb9",
+      "sha256": "2bb13c9c3e18db2e750fd4439a85b00581930440df0cf357339073bccf782a2b"
+    },
+    {
+      "path": "sapiens/engine/runners/base_runner.py",
+      "upstream_path": "sapiens/engine/runners/base_runner.py",
+      "git_blob_sha1": "0f9b2c576ee07b75bc63279c30ee51446f20f108",
+      "sha256": "1de56342f72bef73ab52d51c643bd84ae4c95ffa82806d4c2c1419c39f28d43b"
+    },
+    {
+      "path": "sapiens/engine/visualizers/__init__.py",
+      "upstream_path": "sapiens/engine/visualizers/__init__.py",
+      "git_blob_sha1": "efb9673a98375a08ddcfb65bf86dc6df302fa6cd",
+      "sha256": "0f2cd54d24480b6dfdb557d27750104ea9c42f9d102af5ec71ee01fe62340039"
+    },
+    {
+      "path": "sapiens/engine/visualizers/base_visualizer.py",
+      "upstream_path": "sapiens/engine/visualizers/base_visualizer.py",
+      "git_blob_sha1": "a4baf22d54e0336d40917ed4eb7666b8d39d9896",
+      "sha256": "bb43672ee8fd8328ac484bddee0a34f2165784e6cd3cfae5d72763d57d6b2fbc"
+    },
+    {
+      "path": "sapiens/pose/__init__.py",
+      "upstream_path": "sapiens/pose/__init__.py",
+      "git_blob_sha1": "0f035f3cbea404e8b6a8b9281c1276fe2c5f1eaf",
+      "sha256": "7ea24913eded45f7fd8a7d58e7c441c2fb7293c472a657516cfc36dd079df5ea"
+    },
+    {
+      "path": "sapiens/pose/configs/_base_/keypoints308.py",
+      "upstream_path": "sapiens/pose/configs/_base_/keypoints308.py",
+      "git_blob_sha1": "111f7183b1d8ad544b6e2760d7f69975ba15d016",
+      "sha256": "8602450c4c1ba7cad62814d6ac2a32f25d98c9d498fa7366a6846419ee6b0008"
+    },
+    {
+      "path": "sapiens/pose/configs/keypoints308/shutterstock_goliath_3po/sapiens2_0.4b_keypoints308_shutterstock_goliath_3po-1024x768.py",
+      "upstream_path": "sapiens/pose/configs/keypoints308/shutterstock_goliath_3po/sapiens2_0.4b_keypoints308_shutterstock_goliath_3po-1024x768.py",
+      "git_blob_sha1": "0824ada878c8a5255350219ded0247c35554ca07",
+      "sha256": "819029d50132a87ef3401449e6142b63750e9d5848f71f13425af504ade24313"
+    },
+    {
+      "path": "sapiens/pose/configs/keypoints308/shutterstock_goliath_3po/sapiens2_0.8b_keypoints308_shutterstock_goliath_3po-1024x768.py",
+      "upstream_path": "sapiens/pose/configs/keypoints308/shutterstock_goliath_3po/sapiens2_0.8b_keypoints308_shutterstock_goliath_3po-1024x768.py",
+      "git_blob_sha1": "b08eab49596567caf683e8e792bed7e613cd35d8",
+      "sha256": "f950d146ed56933374dad71ebe65446f4b4c9c036278ff81313f13849018f676"
+    },
+    {
+      "path": "sapiens/pose/configs/keypoints308/shutterstock_goliath_3po/sapiens2_1b_keypoints308_shutterstock_goliath_3po-1024x768.py",
+      "upstream_path": "sapiens/pose/configs/keypoints308/shutterstock_goliath_3po/sapiens2_1b_keypoints308_shutterstock_goliath_3po-1024x768.py",
+      "git_blob_sha1": "6b93c40b283cd77fe1da735720d3fa02adabd7de",
+      "sha256": "d597c370323db5ce9216438109512754545626cba5d61b5e151e93ca2f645a66"
+    },
+    {
+      "path": "sapiens/pose/configs/keypoints308/shutterstock_goliath_3po/sapiens2_5b_keypoints308_shutterstock_goliath_3po-1024x768.py",
+      "upstream_path": "sapiens/pose/configs/keypoints308/shutterstock_goliath_3po/sapiens2_5b_keypoints308_shutterstock_goliath_3po-1024x768.py",
+      "git_blob_sha1": "3e12721c79d54c9cb2408a505f22a1c88b3fa38f",
+      "sha256": "cc00418e71a20fcbdd7f5450f2322549fbf388d395cff8f6486e10caa66c0e2c"
+    },
+    {
+      "path": "sapiens/pose/scripts/demo/keypoints308.sh",
+      "upstream_path": "sapiens/pose/scripts/demo/keypoints308.sh",
+      "git_blob_sha1": "c435c668eebfbdec56475dfefc1786ba7f019bdd",
+      "sha256": "e957c8ee7af9533b6dc4802553f7d62486f1ef881a3fbb2a5b63b89cfe67a5f6"
+    },
+    {
+      "path": "sapiens/pose/scripts/keypoints308/train/sapiens2_0.4b/node.sh",
+      "upstream_path": "sapiens/pose/scripts/keypoints308/train/sapiens2_0.4b/node.sh",
+      "git_blob_sha1": "164b2035b49aab838cc325cc5dbe794d4f3d4234",
+      "sha256": "ddb7f92a6fcadd8a8fda9c54ed28dcb86f713fefb10445073e613e15cfe2d4c1"
+    },
+    {
+      "path": "sapiens/pose/scripts/keypoints308/train/sapiens2_0.8b/node.sh",
+      "upstream_path": "sapiens/pose/scripts/keypoints308/train/sapiens2_0.8b/node.sh",
+      "git_blob_sha1": "cd4ee01e0981c8f5310b4b4bf3ff8418d7ba4f5a",
+      "sha256": "1ed21008db34487fd37a0f02e81edfe67e2984ab5ff7b0312de84ff463487d3d"
+    },
+    {
+      "path": "sapiens/pose/scripts/keypoints308/train/sapiens2_1b/node.sh",
+      "upstream_path": "sapiens/pose/scripts/keypoints308/train/sapiens2_1b/node.sh",
+      "git_blob_sha1": "c42cd5b1fc25734ce0b368baf313f566c15a03a9",
+      "sha256": "5b29b9a9da26406ea44c69949885fca0b1e584bf571c65fa89f4239575129744"
+    },
+    {
+      "path": "sapiens/pose/scripts/keypoints308/train/sapiens2_5b/node.sh",
+      "upstream_path": "sapiens/pose/scripts/keypoints308/train/sapiens2_5b/node.sh",
+      "git_blob_sha1": "41c0840684b3d9f53013c036a5433efaec1ee9f5",
+      "sha256": "d3d26eadef79235290dfce32ffcee5d8e9225547e163771a356818f509edb7a9"
+    },
+    {
+      "path": "sapiens/pose/src/__init__.py",
+      "upstream_path": "sapiens/pose/src/__init__.py",
+      "git_blob_sha1": "0d0485ce2f8252b14fb26c2666849b21532339f4",
+      "sha256": "044c06e7c7fa40a1ec990b58db08c45f122c173174350d46344f1792d1d325f2"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/__init__.py",
+      "upstream_path": "sapiens/pose/src/datasets/__init__.py",
+      "git_blob_sha1": "769c198afc35a993c03340d423e2a7288cac3940",
+      "sha256": "53f3e53f39a9eff1ee66c34db5c6dc5615205f24a79a451de1809ca8f70c9472"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/codecs/__init__.py",
+      "upstream_path": "sapiens/pose/src/datasets/codecs/__init__.py",
+      "git_blob_sha1": "bb002965a6a89eea0ff265893c0f9630d7e5ed08",
+      "sha256": "3a0058467c239807dae89aedc7c093fea7deffbba6b5ddb601bdbcbb9dc73a15"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/codecs/udp_heatmap.py",
+      "upstream_path": "sapiens/pose/src/datasets/codecs/udp_heatmap.py",
+      "git_blob_sha1": "c8f251a6c59e4c62d57bfdaf91228fb2df871eca",
+      "sha256": "50243cf5a36df73a1cd2e17049841581cc65f9972473ab60808c72dcfe6e4a23"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/codecs/utils/__init__.py",
+      "upstream_path": "sapiens/pose/src/datasets/codecs/utils/__init__.py",
+      "git_blob_sha1": "763b5cee6b934d4d7f38b77a4648ad8d9fb2050e",
+      "sha256": "4c61bb0fab89d9f18e82d1094a2665468a00133d894b350b0c62c581343a3f80"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/codecs/utils/gaussian_heatmap.py",
+      "upstream_path": "sapiens/pose/src/datasets/codecs/utils/gaussian_heatmap.py",
+      "git_blob_sha1": "322cb739d261043743545cedd60521ef9b0df7c5",
+      "sha256": "af03dacec61cf5d09895452793d749c7ecda91f38d13ce1faa681101e5d1bda4"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/codecs/utils/instance_property.py",
+      "upstream_path": "sapiens/pose/src/datasets/codecs/utils/instance_property.py",
+      "git_blob_sha1": "a64872f48389ed5bbb0b853224369d137172b488",
+      "sha256": "ae3fdee11b494ac7e7b72773d3698b2b6e785b02286c3d0be34c304b2d80e1e6"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/codecs/utils/offset_heatmap.py",
+      "upstream_path": "sapiens/pose/src/datasets/codecs/utils/offset_heatmap.py",
+      "git_blob_sha1": "776d1eb76fd41582626c75070f54871e9e0bb081",
+      "sha256": "16763b400d083d0f196ec5a36365c3365599ea44e282d2d9ab147cce6d67e45a"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/codecs/utils/post_processing.py",
+      "upstream_path": "sapiens/pose/src/datasets/codecs/utils/post_processing.py",
+      "git_blob_sha1": "e845530673ec161f20e04b28d5d66bc935930b71",
+      "sha256": "dbee6599e877e5c9a469fdad33e14f5ad6b982da1b7b45417be2519ecb2ed208"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/codecs/utils/refinement.py",
+      "upstream_path": "sapiens/pose/src/datasets/codecs/utils/refinement.py",
+      "git_blob_sha1": "9ed66b7dd11e4f7a7b3522846693a8cf2fc77d76",
+      "sha256": "2d44655adca7a4ccb5114428e67a1710654ba300784cc52278ddf423aa53932b"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/keypoints308_3po_dataset.py",
+      "upstream_path": "sapiens/pose/src/datasets/keypoints308_3po_dataset.py",
+      "git_blob_sha1": "a33d21a737226434fa35a47dc815988696a86f3d",
+      "sha256": "211b9c646fbe364e9cbf1defa366eb7a376eb62af019c3119ad29fd09a4dfbe2"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/keypoints308_goliath_dataset.py",
+      "upstream_path": "sapiens/pose/src/datasets/keypoints308_goliath_dataset.py",
+      "git_blob_sha1": "44f5cd48b5cb72a014c380f1c54b09703a457623",
+      "sha256": "97ae4b5e071be543bc107127a517920e4834fed513d01462e2419272debaf37c"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/keypoints308_goliath_eval_dataset.py",
+      "upstream_path": "sapiens/pose/src/datasets/keypoints308_goliath_eval_dataset.py",
+      "git_blob_sha1": "adc4ae6c1777f5c9d44b84ac34adc0eef1cfc567",
+      "sha256": "b560e3a04987d00ae3530c013594a94127aa67012973fce6fca5e265ed488b52"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/keypoints308_shutterstock_dataset.py",
+      "upstream_path": "sapiens/pose/src/datasets/keypoints308_shutterstock_dataset.py",
+      "git_blob_sha1": "a60b6446950257558b4e73854de2cb6f903c010f",
+      "sha256": "e2cc930602e23952fd1f9f0bd6427ad475c82b7f7741d9aef2cb6761965eb874"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/keypoints308_shutterstock_eval_dataset.py",
+      "upstream_path": "sapiens/pose/src/datasets/keypoints308_shutterstock_eval_dataset.py",
+      "git_blob_sha1": "07bc23ed8361110ffa439db3db0aa60de56cad2d",
+      "sha256": "1e47946436c6c52387581c45b140328a03f4a6f82041ca71d80bacd74f51f23e"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/pose_base_dataset.py",
+      "upstream_path": "sapiens/pose/src/datasets/pose_base_dataset.py",
+      "git_blob_sha1": "a78f557ecceeffdd13c3f2231141c0c3b0393cee",
+      "sha256": "2b5d86261d289219d19e2ddc46603adcbed61e8b24df939cc54e6dd455644830"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/transforms/__init__.py",
+      "upstream_path": "sapiens/pose/src/datasets/transforms/__init__.py",
+      "git_blob_sha1": "9858bdfa443f0357093d18c41f147cdf936db351",
+      "sha256": "52edbd6d448e356f8431bc800f31000aba5f62035ed1ccf0a34b7c9b5da7adb0"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/transforms/bbox_transforms.py",
+      "upstream_path": "sapiens/pose/src/datasets/transforms/bbox_transforms.py",
+      "git_blob_sha1": "e5b94baf3ba4cb3c7582de0fe937508d435dce25",
+      "sha256": "0b23a2d908ccaf99e24498b531a5227ff74fa197a9f9c7a0516a32095177ca20"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/transforms/pose_transforms.py",
+      "upstream_path": "sapiens/pose/src/datasets/transforms/pose_transforms.py",
+      "git_blob_sha1": "9c009768868d7a61fce6da05bd7956a2ba3232b4",
+      "sha256": "855f4d2d406c5a555a873648366a89b8c1fe36e85e259c085d9292ada07afb04"
+    },
+    {
+      "path": "sapiens/pose/src/datasets/utils.py",
+      "upstream_path": "sapiens/pose/src/datasets/utils.py",
+      "git_blob_sha1": "0641bbb0890752b9fc0483ddcaa9b10aab39bc54",
+      "sha256": "8ba523e4bb4934ec8f62c51e7cee120b967757e03640a92374b911ced3d2e9a3"
+    },
+    {
+      "path": "sapiens/pose/src/evaluators/__init__.py",
+      "upstream_path": "sapiens/pose/src/evaluators/__init__.py",
+      "git_blob_sha1": "7ae3b2fceb5c0181134218ec806d3bd05e8e3624",
+      "sha256": "1649c1892b4924e2a6c1f7e100820780cdf3b6ab90de346da39e8c58ca766516"
+    },
+    {
+      "path": "sapiens/pose/src/evaluators/keypoints308_evaluator.py",
+      "upstream_path": "sapiens/pose/src/evaluators/keypoints308_evaluator.py",
+      "git_blob_sha1": "cce1ce43b4537919c6d1409cadf98b0d6a79578b",
+      "sha256": "00ec75fe2629b01e8b521560c7b2ca08ec47148d03d7c4d9c6775d56ccdf04e1"
+    },
+    {
+      "path": "sapiens/pose/src/models/__init__.py",
+      "upstream_path": "sapiens/pose/src/models/__init__.py",
+      "git_blob_sha1": "f7cc0bef718fe87be4c8419b261ca639ccd950fb",
+      "sha256": "2e2a92a977d885485238377e199781d6d230d590b659664e8d699a85361d4769"
+    },
+    {
+      "path": "sapiens/pose/src/models/core/__init__.py",
+      "upstream_path": "sapiens/pose/src/models/core/__init__.py",
+      "git_blob_sha1": "ba3c5c5d82fdbdb4a7eb9adb7660308c866fe729",
+      "sha256": "de969cf702ab1f21c8af0e7685188eaad5e1a8a8ce7eeb97f687690a53bf6a5d"
+    },
+    {
+      "path": "sapiens/pose/src/models/core/pose_topdown_estimator.py",
+      "upstream_path": "sapiens/pose/src/models/core/pose_topdown_estimator.py",
+      "git_blob_sha1": "98a8afca801ea90ef28761bc7e1154f44a282c7a",
+      "sha256": "5fdb3342028e8bfee230443cc1b23a21f3e9c531b56467c4cbd7300d5192bbf3"
+    },
+    {
+      "path": "sapiens/pose/src/models/heads/__init__.py",
+      "upstream_path": "sapiens/pose/src/models/heads/__init__.py",
+      "git_blob_sha1": "df61e3d33d498c7a43fded88dbcbd6aef72a9eae",
+      "sha256": "ee40a092eb2d846032582bfddc33374d50460f830af46091c0dcb4d4ff613d39"
+    },
+    {
+      "path": "sapiens/pose/src/models/heads/pose_heatmap_head.py",
+      "upstream_path": "sapiens/pose/src/models/heads/pose_heatmap_head.py",
+      "git_blob_sha1": "405773cb90dc1bc2b66b49e5c072dd6e6909d3e5",
+      "sha256": "f2ce65eeead23afaeafffbbcefa571577cc7bae2dc17948448530a4aced4eba6"
+    },
+    {
+      "path": "sapiens/pose/src/models/init_model.py",
+      "upstream_path": "sapiens/pose/src/models/init_model.py",
+      "git_blob_sha1": "03b9201a9e35c0c70ac31a5dada88bac7a6a2112",
+      "sha256": "5cd24cbea03c2f7381b853067fc8d9ed82ff6218a87a0ff8da711644a4d77331"
+    },
+    {
+      "path": "sapiens/pose/src/models/losses/__init__.py",
+      "upstream_path": "sapiens/pose/src/models/losses/__init__.py",
+      "git_blob_sha1": "86d6bc105a189d8ea7d025fdcbfacaa2c9eb42aa",
+      "sha256": "9c95ee58be0f10a561252deff2cec6602a85e8446ea2d52640a5701adaaef0dd"
+    },
+    {
+      "path": "sapiens/pose/src/models/losses/heatmap_loss.py",
+      "upstream_path": "sapiens/pose/src/models/losses/heatmap_loss.py",
+      "git_blob_sha1": "f78babef930edf56cd8386a1fe85f4c32d423b52",
+      "sha256": "fc452020b8c58cc02cea765954e47f57b98539f18ec60b152e50341e1e1598ac"
+    },
+    {
+      "path": "sapiens/pose/src/runners/__init__.py",
+      "upstream_path": "sapiens/pose/src/runners/__init__.py",
+      "git_blob_sha1": "fbce0626930cee12b06fb2bb709db82069c0f869",
+      "sha256": "6a5f0a0e9fce31b696b1535c29a2568db5c5f20c165cbce09b60d26bfaea6177"
+    },
+    {
+      "path": "sapiens/pose/src/runners/pose_runner.py",
+      "upstream_path": "sapiens/pose/src/runners/pose_runner.py",
+      "git_blob_sha1": "bf82b0fcc30b6b74f599da39fa4d3154c2dfab12",
+      "sha256": "4793f48fd36529810ee8dd7682d5eca2da383f189dff7e08833a146e6b8d8860"
+    },
+    {
+      "path": "sapiens/pose/src/visualizers/__init__.py",
+      "upstream_path": "sapiens/pose/src/visualizers/__init__.py",
+      "git_blob_sha1": "1f9b52a93fddd97a3e80c169cc6b619429a02972",
+      "sha256": "590fe0f655d8f563b416f8ab01ad7db72d6489517e5e7c5d9030769f3abab75a"
+    },
+    {
+      "path": "sapiens/pose/src/visualizers/pose_visualizer.py",
+      "upstream_path": "sapiens/pose/src/visualizers/pose_visualizer.py",
+      "git_blob_sha1": "fe0dccae4f41b551d54a8fd8dfdf7d1b6621d804",
+      "sha256": "82859ac4cdffa36d1d4c5cbbb83b9b07b461608064cf72d57613ef54f4409e4d"
+    },
+    {
+      "path": "sapiens/pose/tools/deployment/pytorch2torchscript.py",
+      "upstream_path": "sapiens/pose/tools/deployment/pytorch2torchscript.py",
+      "git_blob_sha1": "7b71864925379e9e6339a4960f6dc6714da7b396",
+      "sha256": "55fb577cbab0058628ae62ff05716d3b44dfecc6710304dc885c8ce283f24463"
+    },
+    {
+      "path": "sapiens/pose/tools/dist_test.sh",
+      "upstream_path": "sapiens/pose/tools/dist_test.sh",
+      "git_blob_sha1": "06fe6c67e46c4ffc2458d561c93465782ba49399",
+      "sha256": "15331c2b980ee736afe422efa8952594d2831ad51716dc212354092d93557022"
+    },
+    {
+      "path": "sapiens/pose/tools/dist_train.sh",
+      "upstream_path": "sapiens/pose/tools/dist_train.sh",
+      "git_blob_sha1": "c5e50b63e5e3208c89e7ea6420da7c1838c33b85",
+      "sha256": "deb1b6568642da1caf3faaceffc0fd9b39f4c93d1833a1899ae796b3e78dbcfc"
+    },
+    {
+      "path": "sapiens/pose/tools/test.py",
+      "upstream_path": "sapiens/pose/tools/test.py",
+      "git_blob_sha1": "dc0c4a410854eb62b9c04e823c6b7f3085d8e9c4",
+      "sha256": "5d04e39407a9a1ce640841e99f5b34894c6502dc90ce47412f8d1e58b187964b"
+    },
+    {
+      "path": "sapiens/pose/tools/train.py",
+      "upstream_path": "sapiens/pose/tools/train.py",
+      "git_blob_sha1": "49f180c008f71fbbf1ad9d5dba4ee9e9282aba2d",
+      "sha256": "4408edad8fbafdaf53312be9873e0ed903ef6af2538e13895a4ad692f3930893"
+    },
+    {
+      "path": "sapiens/pose/tools/vis/pose_render_utils.py",
+      "upstream_path": "sapiens/pose/tools/vis/pose_render_utils.py",
+      "git_blob_sha1": "3da108bb2fe67ab4c4dccc4412e784410bc53d33",
+      "sha256": "dacd1d3f697918afaa4ba1b75096e8e85ea60176dd8eeef7f1aa0b2546eb5e9e"
+    },
+    {
+      "path": "sapiens/pose/tools/vis/vis_pose.py",
+      "upstream_path": "sapiens/pose/tools/vis/vis_pose.py",
+      "git_blob_sha1": "7775360fc85720017d18280bdd8feb3958223784",
+      "sha256": "cafcdd931b31ec5d939d45a8619c5e5a5fbce4044806de45a97ccc49bdbd1b63"
+    },
+    {
+      "path": "sapiens/registry.py",
+      "upstream_path": "sapiens/registry.py",
+      "git_blob_sha1": "3523ba1d5cc0c9817b8fede926e548f609381112",
+      "sha256": "8c7c17c05bf7c8147c4fdbd5b79023445cabef094d93d7896ef01294a62dad61"
+    },
+    {
+      "path": "sapiens/version.py",
+      "upstream_path": "sapiens/version.py",
+      "git_blob_sha1": "e8029def5bca55388dc97cd737a78bb94e73d553",
+      "sha256": "38fc1f6f1632b95418a6e06904107ae1e8a20e17c134efeecbf72bc68532f68e"
+    }
+  ]
+}
