@@ -1,12 +1,12 @@
 __pycache__/
 *.py[cod]
 .venv/
-build/
-dist/
+/build/
+/dist/
 *.egg-info/
-weights/
-models/
-output/
+/weights/
+/models/
+/output/
 *.safetensors
 *.onnx
 *.onnx.data
